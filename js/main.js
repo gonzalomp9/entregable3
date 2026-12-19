@@ -1,7 +1,7 @@
 alert("Bienvenido al simulador de máquina de infusiones.")
 
-const CantidadMinimaDescuento 
-const SegundosDePreparado
+const CantidadMinimaDescuento = 3
+const SegundosDePreparado = 10
 
 // pedimos numero de infu
 const pedirNumeroDeInfusion = mensaje => parseInt(prompt(mensaje))
@@ -41,4 +41,10 @@ while (infusion === "") {
       alert("Opción inválida. Elegí entre 1 y 4.")
       break;
   }
+}
+
+let cantidad = pedirNumeroDeInfusion("¿Cuantas unidades querés?")
+
+while(isNaN(cantidad) || cantidad <= 0) {
+  cantidad = pedirNumeroDeInfusion("Cantidad invlida. Probá de nuevo:")
 }
